@@ -6,5 +6,6 @@ Solution Approach: When Power Platform’s Power Flow will upload the Dovamo fil
 
 It gets stored in the Azure Storage and it triggers the Azure Function. Azure function can be written in Python, C#, Java, etc. Azure Function code which reads Dovamo and creates Blank – 3U. When its available Power Flow will pick the data “Blank – 3U” sheet and injects the data in Dataverse DOVAMO table. 
 
-DigiIP do have Azure@Shell Subscription for Azure Storage to store attachments and Dovamo files. Only Azure Function having C# code to read the Dovamo xlsb format and generate the data required from Blank – 3U. C# code is available in Github repository: [ParseXLSBFunctionApp/ParseXLSBFunction.cs at main · n-nkumar/ParseXLSBFunctionApp (github.com)](https://github.com/n-nkumar/ParseXLSBFunctionApp/blob/main/ParseXLSBFunction.cs)
+DigiIP do have Azure@Shell Subscription for Azure Storage to store attachments and Dovamo files. Only Azure Function having C# code to read the Dovamo xlsb format and generate the data required from Blank – 3U. 
+
 <img width="467" alt="image" src="https://github.com/n-nkumar/ParseXLSBFunctionApp/assets/136648688/2b4f1087-aa6f-4eb0-bebf-a0c7074f5119">
